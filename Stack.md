@@ -14,7 +14,6 @@
 
 
 
-#### Chioce
 
 #### Java version : 21 
 
