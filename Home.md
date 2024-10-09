@@ -1,1 +1,1 @@
-Welcome to the academy-platform wiki!
+ academy-platform 위키입니다!
