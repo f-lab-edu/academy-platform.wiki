@@ -4,7 +4,7 @@
 >
 > - Java Version : 21
 > - Build : gradle
-> - DB : mysql, redis
+> - DB : mariaDB, redis
 > - 형상관리 : github
 > - CI/CD : github action , docker
 > - FrameWork : Spring boot 3.0, Spring security 
